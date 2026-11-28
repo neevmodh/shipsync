@@ -1,8 +1,9 @@
 "use client";
 import { useParams } from "next/navigation";
 import { useEffect } from "react";
-import { Lock, Ship } from "lucide-react";
+import { Lock } from "lucide-react";
 import { useStore } from "@/lib/store";
+import { BrandMark } from "@/components/Shell";
 import { evaluate } from "@/lib/rules";
 import { canSee, DOC_LABEL, DOC_ORDER, FIELD_LABEL, FIELD_ORDER, gateReason, ROLE_LABEL } from "@/lib/engine";
 import { BlockerList, BlockerTitle, TaskList, Timeline } from "@/components/pieces";
@@ -24,7 +25,7 @@ export default function Portal() {
   const mineB = a.blockers.filter((b) => b.owner === r);
   return (
     <div className="min-h-screen bg-canvas">
-      <header className="bg-navy px-6 py-4 text-white"><div className="mx-auto flex max-w-3xl items-center gap-3"><span className="flex size-9 items-center justify-center rounded-lg bg-teal"><Ship size={20} /></span><div><div className="font-semibold">ShipSync partner link</div><div className="text-[11px] text-slate-300">{ROLE_LABEL[r]} · {s.parties[r]} · no login or ERP needed</div></div></div></header>
+      <header className="bg-navy px-6 py-4 text-white"><div className="mx-auto flex max-w-3xl items-center gap-3"><BrandMark size={36} /><div><div className="font-semibold">ShipSync partner link</div><div className="text-[11px] text-slate-300">{ROLE_LABEL[r]} · {s.parties[r]} · no login or ERP needed</div></div></div></header>
       <main className="mx-auto max-w-3xl space-y-5 p-6">
         <Card><div className="p-6"><div className="text-xs font-semibold text-mute">{s.id}</div><h1 className="text-xl font-semibold text-navy">{s.product}</h1><p className="text-sm text-mute">{s.loadPort.name} to {s.dischPort.name} · readiness {a.score}%{a.clean ? " · clear to ship" : ""}</p></div><div className="border-t border-line bg-canvas/60 px-4 py-5"><Timeline s={s} /></div></Card>
         <Card title={<BlockerTitle n={mineB.length} />}><BlockerList s={s} blockers={mineB} /></Card>

@@ -1,7 +1,8 @@
 "use client";
 import { useParams } from "next/navigation";
-import { Check, Ship } from "lucide-react";
+import { Check } from "lucide-react";
 import { useStore } from "@/lib/store";
+import { BrandMark } from "@/components/Shell";
 import WorldMap from "@/components/WorldMap";
 import { ago, Card, Pill } from "@/components/ui";
 
@@ -19,7 +20,7 @@ export default function Track() {
   const status = delivered ? "Delivered" : sailedAt ? "In transit" : s.milestones.find((m) => m.key === "gateIn")?.at ? "At port" : "Preparing for shipment";
   return (
     <div className="min-h-screen bg-canvas">
-      <header className="bg-navy px-6 py-4 text-white"><div className="mx-auto flex max-w-3xl items-center gap-3"><span className="flex size-9 items-center justify-center rounded-lg bg-teal"><Ship size={20} /></span><div><div className="font-semibold">ShipSync tracking</div><div className="text-[11px] text-slate-300">Public view for the consignee. No login. Logi-Sys compatible (LogiTRACK style).</div></div></div></header>
+      <header className="bg-navy px-6 py-4 text-white"><div className="mx-auto flex max-w-3xl items-center gap-3"><BrandMark size={36} /><div><div className="font-semibold">ShipSync tracking</div><div className="text-[11px] text-slate-300">Public view for the consignee. No login. Logi-Sys compatible (LogiTRACK style).</div></div></div></header>
       <main className="mx-auto max-w-3xl space-y-5 p-6">
         <Card><div className="p-6">
           <div className="flex flex-wrap items-center justify-between gap-3"><div><div className="text-xs font-semibold text-mute">{s.id}</div><h1 className="text-2xl font-semibold text-navy">{s.product}</h1><p className="text-sm text-mute">{s.loadPort.name} to {s.dischPort.name}</p></div><Pill tone={delivered ? "green" : sailedAt ? "teal" : "amber"}>{status}</Pill></div>

@@ -101,7 +101,7 @@ export default function Landing() {
             <g fontFamily="IBM Plex Mono,monospace" fontSize="12" fill="#0a2b3e" letterSpacing="2"><text x="40" y="160">WP 01</text><text x="420" y="150">WP 02</text><text x="760" y="140">WP 03</text><text x="1100" y="110">WP 04</text></g>
           </svg></div>
           <div className="grid4 mt24">
-            {[["01", "Invite", "Create a shipment and invite every party by link. No account or ERP needed."], ["02", "Upload", "Documents are read and every field is cross-checked against the others."], ["03", "Pre-flight", "Twelve rules run before filing. Each failure gets an owner, a deadline and a rupee cost."]].map(([n, t, d]) => (
+            {[["01", "Invite", "Create a shipment and invite every party by link. No account or ERP needed."], ["02", "Upload", "Documents are read and every field is cross-checked against the others."], ["03", "Pre-flight", "Eleven rules run before filing. Each failure gets an owner, a deadline and a rupee cost."]].map(([n, t, d]) => (
               <div key={n} className="card lift pad reveal"><div className="step-n">{n}</div><h3 className="b mt8" style={{ fontSize: 18, color: "var(--deep)" }}>{t}</h3><p className="mute mt8">{d}</p></div>))}
             <div className="card dk lift pad reveal"><div className="step-n" style={{ color: "#2b6a7e" }}>04</div><h3 className="b mt8" style={{ fontSize: 18 }}>Clear to sail</h3><p className="mt8" style={{ color: "#b4cdd1" }}>Filing unlocks, the next party is told, and consignee tracking goes live.</p></div>
           </div>
