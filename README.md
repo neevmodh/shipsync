@@ -7,11 +7,13 @@
 ### Clear to ship, before it costs you.
 
 A shared shipment record for **exporters, freight forwarders, customs brokers and transporters**.<br/>
-ShipSync checks the documents **before customs filing**, names **who must fix what**, and prices the delay **in rupees**.
+ShipSync checks the documents **before customs filing**, names **who must fix what**, and prices the delay **in rupees**.<br/>
+**Live app:** [shipsync-pink.vercel.app](https://shipsync-pink.vercel.app) · **Demo video:** [youtu.be/pCGNcax8cwQ](https://youtu.be/pCGNcax8cwQ)
 
 <br/>
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-shipsync--pink.vercel.app-17a79f?style=for-the-badge&logo=vercel&logoColor=white)](https://shipsync-pink.vercel.app)
+[![Demo video](https://img.shields.io/badge/Demo%20video-YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pCGNcax8cwQ)
 [![LogiTHON 2026](https://img.shields.io/badge/LogiTHON%202026-Track%201-ff6a3d?style=for-the-badge)](#-hackathon)
 [![Team](https://img.shields.io/badge/Team-Beyond%20Logic-0a2b3e?style=for-the-badge)](#-team)
 
