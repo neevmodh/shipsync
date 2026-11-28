@@ -311,10 +311,15 @@ HS and rule tables are small samples; ShipSync flags likely problems and is not 
 Built for **LogiTHON 2026** by **Softlink Global**, hosted at Atharva University, Mumbai.<br/>
 **Track 1:** Digital Logistics Connectivity and Collaboration ("One Shipment, One Digital Platform").
 
-Round 1 materials: [`docs/ShipSync_Round1_Deck.pptx`](docs/ShipSync_Round1_Deck.pptx) · [`docs/ShipSync_Video_Script.md`](docs/ShipSync_Video_Script.md)
+| Submission | Link |
+|---|---|
+| Live app | [shipsync-pink.vercel.app](https://shipsync-pink.vercel.app) |
+| Demo video (2:49) | [youtu.be/pCGNcax8cwQ](https://youtu.be/pCGNcax8cwQ) |
+| Deck | [PDF](docs/ShipSync_Round1_Deck.pdf) · [PPTX](docs/ShipSync_Round1_Deck.pptx) |
+| Video script | [`docs/ShipSync_Video_Script.md`](docs/ShipSync_Video_Script.md) |
 
 ## 👋 Team
 
-**Team Beyond Logic**
+**Team Beyond Logic**: Neev Modh and Om Vaghela, Nirma University, Ahmedabad.
 
 <sub>Map data © OpenStreetMap contributors. Fonts from Google Fonts.</sub>
